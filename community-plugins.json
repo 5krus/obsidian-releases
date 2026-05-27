@@ -29986,5 +29986,12 @@
     "author": "altocomputer",
     "description": "This plugin has not been manually reviewed by Obsidian staff. Decorate exported Apple Notes and Bear Notes with native app icons. Open notes in their source app from Obsidian.",
     "repo": "podviaznikov/exporter-obsidian"
+  },
+  {
+    "id": "seamless-embeds",
+    "name": "Seamless Embeds",
+    "author": "5krus",
+    "description": "Makes embedded/transcluded notes visually indistinguishable from surrounding text.",
+    "repo": "5krus/obsidian-seamless-embeds"
   }
 ]
